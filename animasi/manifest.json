@@ -2897,24 +2897,24 @@
   },
   {
    "kunci": "سبحنلذيسخرلنهذومكنلهمقرنينونليربنلمنقلبون",
-   "ep": "132-disalip-bebek",
+   "ep": "248-mudik-mobil-kabur",
    "judul": "Doa Naik Kendaraan",
    "varian": "A",
-   "detik": 37,
-   "video": "https://github.com/ivhal/dzikir-harianku-privacy/releases/download/animasi-132-disalip-bebek_v1/132-disalip-bebek_v1.mp4",
-   "pratinjau": "https://github.com/ivhal/dzikir-harianku-privacy/releases/download/animasi-132-disalip-bebek_v1/132-disalip-bebek_v1_pratinjau.mp4",
-   "sampul": "https://github.com/ivhal/dzikir-harianku-privacy/releases/download/animasi-132-disalip-bebek_v1/132-disalip-bebek_v1.jpg",
-   "judul_saran": "Naik bebek air, kok malah disalip? 🦆 Doa naik kendaraan (QS. Az-Zukhruf 13–14): 'Subhaanalladzii sakhkhara lanaa haadzaa…' — dibaca Nabi ﷺ setiap naik kendaraan. Kirim ke ayah yang selalu jadi 'mesin' liburan keluarga! 😆",
+   "detik": 39,
+   "video": "https://github.com/ivhal/dzikir-harianku-privacy/releases/download/animasi-248-mudik-mobil-kabur_v2/248-mudik-mobil-kabur_v2.mp4",
+   "pratinjau": "https://github.com/ivhal/dzikir-harianku-privacy/releases/download/animasi-248-mudik-mobil-kabur_v2/248-mudik-mobil-kabur_v2_pratinjau.mp4",
+   "sampul": "https://github.com/ivhal/dzikir-harianku-privacy/releases/download/animasi-248-mudik-mobil-kabur_v2/248-mudik-mobil-kabur_v2.jpg",
+   "judul_saran": "Mau mudik, mobilnya malah KABUR? 🚗 Doa naik kendaraan (HR. Muslim 1342; QS. Az-Zukhruf 13–14): \"Subhaanalladzii sakhkhara lanaa haadzaa…\" Semoga mudikmu selamat sampai tujuan — jangan lupa rem tangan 🤍",
    "tagar": [
+    "#mudik",
     "#doanaikkendaraan",
-    "#subhanalladzisakhkharalana",
-    "#doaharian",
-    "#doaanak",
+    "#remtangan",
+    "#kartunislami",
     "#dzikirharianku"
    ],
-   "versi": 1,
-   "mb": 9.5,
-   "sidik": "98013b80111d5421"
+   "versi": 2,
+   "mb": 7.9,
+   "sidik": "a7a252e55998b6e1"
   },
   {
    "kunci": "ستودعللهدينكومنتكوخوتيمعملك",
@@ -4217,6 +4217,27 @@
    "versi": 1,
    "mb": 7.0,
    "sidik": "983ad80746bba0c4"
+  },
+  {
+   "kunci": "سبحنلذيسخرلنهذومكنلهمقرنينونليربنلمنقلبون",
+   "ep": "132-disalip-bebek",
+   "judul": "Doa Naik Kendaraan",
+   "varian": "A",
+   "detik": 37,
+   "video": "https://github.com/ivhal/dzikir-harianku-privacy/releases/download/animasi-132-disalip-bebek_v1/132-disalip-bebek_v1.mp4",
+   "pratinjau": "https://github.com/ivhal/dzikir-harianku-privacy/releases/download/animasi-132-disalip-bebek_v1/132-disalip-bebek_v1_pratinjau.mp4",
+   "sampul": "https://github.com/ivhal/dzikir-harianku-privacy/releases/download/animasi-132-disalip-bebek_v1/132-disalip-bebek_v1.jpg",
+   "judul_saran": "Naik bebek air, kok malah disalip? 🦆 Doa naik kendaraan (QS. Az-Zukhruf 13–14): 'Subhaanalladzii sakhkhara lanaa haadzaa…' — dibaca Nabi ﷺ setiap naik kendaraan. Kirim ke ayah yang selalu jadi 'mesin' liburan keluarga! 😆",
+   "tagar": [
+    "#doanaikkendaraan",
+    "#subhanalladzisakhkharalana",
+    "#doaharian",
+    "#doaanak",
+    "#dzikirharianku"
+   ],
+   "versi": 1,
+   "mb": 9.5,
+   "sidik": "98013b80111d5421"
   },
   {
    "kunci": "بسملله",
