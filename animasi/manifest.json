@@ -88,24 +88,24 @@
   },
   {
    "kunci": "بسمللهولهوخره",
-   "ep": "18-lupa-bismillah",
+   "ep": "245-lupa-bismillah-rendang",
    "judul": "Bila Lupa Membaca Doa Sebelum Makan",
    "varian": "A",
-   "detik": 41,
-   "video": "https://github.com/ivhal/dzikir-harianku-privacy/releases/download/animasi-18-lupa-bismillah_v6/18-lupa-bismillah_v6.mp4",
-   "pratinjau": "https://github.com/ivhal/dzikir-harianku-privacy/releases/download/animasi-18-lupa-bismillah_v6/18-lupa-bismillah_v6_pratinjau.mp4",
-   "sampul": "https://github.com/ivhal/dzikir-harianku-privacy/releases/download/animasi-18-lupa-bismillah_v6/18-lupa-bismillah_v6.jpg",
-   "judul_saran": "Makan lahap, malah lupa bismillah? 😱 Doa lupa bismillah saat makan, dari Nabi ﷺ: Bismillaahi awwalahu wa aakhirohu (HR. Abu Daud, Tirmidzi). Kirim ke pasanganmu!",
+   "detik": 36,
+   "video": "https://github.com/ivhal/dzikir-harianku-privacy/releases/download/animasi-245-lupa-bismillah-rendang_v7/245-lupa-bismillah-rendang_v7.mp4",
+   "pratinjau": "https://github.com/ivhal/dzikir-harianku-privacy/releases/download/animasi-245-lupa-bismillah-rendang_v7/245-lupa-bismillah-rendang_v7_pratinjau.mp4",
+   "sampul": "https://github.com/ivhal/dzikir-harianku-privacy/releases/download/animasi-245-lupa-bismillah-rendang_v7/245-lupa-bismillah-rendang_v7.jpg",
+   "judul_saran": "Lupa bismillah, kok ada yang IKUT makan? 🍛 Doa bila lupa membaca doa sebelum makan (HR. Abu Daud 3767): \"Bismillaahi awwalahu wa aakhirohu\". Semoga bermanfaat untuk keluarga 🤍",
    "tagar": [
-    "#doalupabismillah",
+    "#bismillah",
     "#doasebelummakan",
-    "#adabmakan",
-    "#parentingislami",
+    "#doalupa",
+    "#kartunislami",
     "#dzikirharianku"
    ],
-   "versi": 6,
-   "mb": 9.9,
-   "sidik": "781b4d56f0349c02"
+   "versi": 7,
+   "mb": 7.2,
+   "sidik": "a9fcbf3c9cd4f271"
   },
   {
    "kunci": "للهمغفرذنبهوطهرقلبهوحصنفرجه",
@@ -4028,6 +4028,27 @@
    "versi": 1,
    "mb": 8.8,
    "sidik": "b72a189c498571bc"
+  },
+  {
+   "kunci": "بسمللهولهوخره",
+   "ep": "18-lupa-bismillah",
+   "judul": "Bila Lupa Membaca Doa Sebelum Makan",
+   "varian": "A",
+   "detik": 41,
+   "video": "https://github.com/ivhal/dzikir-harianku-privacy/releases/download/animasi-18-lupa-bismillah_v6/18-lupa-bismillah_v6.mp4",
+   "pratinjau": "https://github.com/ivhal/dzikir-harianku-privacy/releases/download/animasi-18-lupa-bismillah_v6/18-lupa-bismillah_v6_pratinjau.mp4",
+   "sampul": "https://github.com/ivhal/dzikir-harianku-privacy/releases/download/animasi-18-lupa-bismillah_v6/18-lupa-bismillah_v6.jpg",
+   "judul_saran": "Makan lahap, malah lupa bismillah? 😱 Doa lupa bismillah saat makan, dari Nabi ﷺ: Bismillaahi awwalahu wa aakhirohu (HR. Abu Daud, Tirmidzi). Kirim ke pasanganmu!",
+   "tagar": [
+    "#doalupabismillah",
+    "#doasebelummakan",
+    "#adabmakan",
+    "#parentingislami",
+    "#dzikirharianku"
+   ],
+   "versi": 6,
+   "mb": 9.9,
+   "sidik": "781b4d56f0349c02"
   },
   {
    "kunci": "للهمبركلنفيهوطعمنخيرمنه",
